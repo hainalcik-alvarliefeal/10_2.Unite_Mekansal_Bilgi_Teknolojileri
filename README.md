@@ -1,1 +1,0 @@
-# 10_2.Unite_Mekansal_Bilgi_Teknolojileri
